@@ -1,10 +1,6 @@
 # Clockdin – Student Event Discovery & Management Platform
 
 <p align="center">
-  <img src="client/public/logo.svg" alt="Clockdin Logo" width="100" />
-</p>
-
-<p align="center">
   <strong>Discover Opportunities. Manage Your Time. Stay Ahead.</strong>
 </p>
 
