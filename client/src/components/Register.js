@@ -47,11 +47,10 @@ const Register = () => {
       console.log('Passwords do not match');
     } else {
       const newUser = {
-        fullName,
-        email,
-        university,
+        name: fullName.trim(),
+        email: email.trim().toLowerCase(),
         password
-      }
+      };
       try {
         const config = {
           headers: {
